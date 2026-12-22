@@ -1,6 +1,6 @@
 {
   "name": "repairchacha",
   "scripts": {
-    "postinstall": "npm --prefix client install"
+    "build": "npm --prefix client install && npm --prefix client run build"
   }
 }
