@@ -1,2 +1,4 @@
 
-"postinstall": "npm --prefix client install"
+"scripts": {
+  "build": "vite build"
+}
