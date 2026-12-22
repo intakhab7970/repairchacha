@@ -1,7 +1,2 @@
 
-{
-  "name": "repairchacha",
-  "scripts": {
-    "postinstall": "npm --prefix client install"
-  }
-}
+"postinstall": "npm --prefix client install"
